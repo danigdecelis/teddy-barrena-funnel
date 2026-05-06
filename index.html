@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Los 5 errores de liderazgo que estan frenando a tu empresa | Teddy Barrena Academy</title>
+<meta name="description" content="Guia gratuita para duenos de negocio y emprendedores. Descubri los 5 errores de liderazgo que frenan tu empresa y como corregirlos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700;800&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #BF8B2E;
+    --gold-light: rgba(191, 139, 46, 0.12);
+    --gold-border: rgba(191, 139, 46, 0.25);
+    --dark: #0A0A0A;
+    --dark-mid: #111111;
+    --dark-card: #181510;
+    --cream: #F6F4F1;
+    --cream-muted: rgba(246, 244, 241, 0.65);
+    --cream-faint: rgba(246, 244, 241, 0.12);
+    --off-white: #F2F0EC;
+    --body-text: #3A3530;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--body-text);
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: rgba(10, 10, 10, 0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(191, 139, 46, 0.15);
+    padding: 0 40px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    text-decoration: none;
+    line-height: 1.1;
+  }
+
+  .nav-logo-bold {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--gold);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  .nav-logo-light {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: rgba(191, 139, 46, 0.75);
+  }
+
+  .nav-cta {
+    font-family: 'Barlow', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--gold);
+    border: 1px solid var(--gold-border);
+    padding: 8px 20px;
+    border-radius: 24px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+
+  .nav-cta:hover {
+    background: var(--gold);
+    color: var(--dark);
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    background: var(--dark);
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding-top: 64px;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 70% 60% at 75% 40%, rgba(191, 139, 46, 0.18) 0%, transparent 65%),
+      radial-gradient(ellipse 50% 80% at 0% 100%, rgba(120, 60, 0, 0.2) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 80px 40px 80px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    font-family: 'Barlow', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--gold);
+    border: 1px solid var(--gold-border);
+    padding: 6px 16px;
+    border-radius: 24px;
+    margin-bottom: 32px;
+  }
+
+  .hero h1 {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-weight: 800;
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.1;
+    color: var(--cream);
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+  }
+
+  .hero h1 span {
+    color: var(--gold);
+  }
+
+  .hero-sub {
+    font-size: 19px;
+    font-weight: 400;
+    color: var(--cream-muted);
+    margin-bottom: 40px;
+    max-width: 540px;
+    line-height: 1.6;
+  }
+
+  .hero-pains {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 44px;
+  }
+
+  .hero-pain {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 15px;
+    color: var(--cream-muted);
+  }
+
+  .hero-pain::before {
+    content: '✓';
+    font-weight: 700;
+    color: var(--gold);
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* FORM */
+  .form-box {
+    background: rgba(191, 139, 46, 0.07);
+    border: 1px solid var(--gold-border);
+    border-radius: 12px;
+    padding: 32px;
+    max-width: 520px;
+  }
+
+  .form-label {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin-bottom: 20px;
+    display: block;
+  }
+
+  .form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  .form-input {
+    width: 100%;
+    padding: 14px 18px;
+    background: rgba(246, 244, 241, 0.06);
+    border: 1px solid rgba(191, 139, 46, 0.2);
+    border-radius: 8px;
+    font-family: 'Barlow', sans-serif;
+    font-size: 15px;
+    color: var(--cream);
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .form-input::placeholder { color: rgba(246, 244, 241, 0.35); }
+  .form-input:focus { border-color: var(--gold); }
+
+  .btn-primary {
+    width: 100%;
+    padding: 16px 24px;
+    background: var(--gold);
+    color: var(--dark);
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 24px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+  }
+
+  .btn-primary:hover {
+    background: #D4A040;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(191, 139, 46, 0.35);
+  }
+
+  .form-privacy {
+    font-size: 12px;
+    color: rgba(246, 244, 241, 0.3);
+    text-align: center;
+    margin-top: 12px;
+  }
+
+  .form-success {
+    display: none;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .form-success h3 {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-size: 22px;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  .form-success p {
+    color: var(--cream-muted);
+    font-size: 15px;
+  }
+
+  /* CREDIBILITY */
+  .credibility {
+    background: var(--dark-mid);
+    border-top: 1px solid rgba(191, 139, 46, 0.1);
+    border-bottom: 1px solid rgba(191, 139, 46, 0.1);
+    padding: 28px 40px;
+  }
+
+  .cred-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+  }
+
+  .cred-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--cream-muted);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+  }
+
+  .cred-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* SECTIONS */
+  .section {
+    padding: 80px 40px;
+  }
+
+  .section-inner {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+
+  .section h2 {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-weight: 800;
+    font-size: clamp(26px, 4vw, 36px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+    letter-spacing: -0.3px;
+  }
+
+  .section p {
+    font-size: 16px;
+    line-height: 1.75;
+    margin-bottom: 16px;
+  }
+
+  /* PROBLEMS (dark) */
+  .problems-section {
+    background: var(--dark-card);
+    padding: 80px 40px;
+  }
+
+  .problems-section .section-label { color: var(--gold); }
+  .problems-section h2 { color: var(--cream); }
+  .problems-section p { color: var(--cream-muted); }
+
+  .problem-cards {
+    display: grid;
+    gap: 16px;
+    margin-top: 40px;
+  }
+
+  .problem-card {
+    background: rgba(246, 244, 241, 0.04);
+    border: 1px solid rgba(191, 139, 46, 0.15);
+    border-left: 3px solid var(--gold);
+    border-radius: 8px;
+    padding: 24px 28px;
+  }
+
+  .problem-card h3 {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+
+  .problem-card p {
+    font-size: 15px;
+    color: var(--cream-muted);
+    margin-bottom: 0;
+    line-height: 1.65;
+  }
+
+  /* GUIDE CONTENTS */
+  .guide-section {
+    background: var(--off-white);
+    padding: 80px 40px;
+  }
+
+  .guide-section h2 { color: var(--dark); }
+
+  .guide-items {
+    display: grid;
+    gap: 0;
+    margin-top: 40px;
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .guide-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px 28px;
+    background: #fff;
+    border-bottom: 1px solid rgba(0,0,0,0.07);
+    transition: background 0.15s;
+  }
+
+  .guide-item:last-child { border-bottom: none; }
+  .guide-item:hover { background: #fdf9f2; }
+
+  .guide-num {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--gold);
+    line-height: 1;
+    min-width: 40px;
+    margin-top: 2px;
+  }
+
+  .guide-item-text h3 {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--dark);
+    margin-bottom: 4px;
+  }
+
+  .guide-item-text p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 0;
+    line-height: 1.55;
+  }
+
+  /* AUTHORITY */
+  .authority-section {
+    background: #fff;
+    padding: 80px 40px;
+  }
+
+  .authority-card {
+    background: var(--dark);
+    border-radius: 12px;
+    padding: 48px;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .authority-card::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 40%;
+    height: 100%;
+    background: radial-gradient(ellipse at top right, rgba(191, 139, 46, 0.12), transparent 70%);
+  }
+
+  .authority-avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+
+  .authority-avatar-placeholder {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    background: rgba(191, 139, 46, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--gold);
+  }
+
+  .authority-content h3 {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--cream);
+    margin-bottom: 4px;
+  }
+
+  .authority-content .authority-title {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin-bottom: 20px;
+  }
+
+  .authority-content p {
+    font-size: 15px;
+    color: var(--cream-muted);
+    line-height: 1.7;
+    margin-bottom: 0;
+  }
+
+  .authority-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 24px;
+  }
+
+  .authority-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .authority-stat .num {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .authority-stat .lbl {
+    font-size: 12px;
+    color: rgba(246, 244, 241, 0.45);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  /* FINAL CTA */
+  .final-cta {
+    background: var(--dark);
+    padding: 80px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .final-cta::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 60% 70% at 50% 0%, rgba(191, 139, 46, 0.15), transparent 60%);
+    pointer-events: none;
+  }
+
+  .final-cta-inner {
+    max-width: 560px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  .final-cta h2 {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-size: clamp(26px, 4vw, 36px);
+    font-weight: 800;
+    color: var(--cream);
+    margin-bottom: 16px;
+    line-height: 1.15;
+  }
+
+  .final-cta p {
+    color: var(--cream-muted);
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+
+  .final-form-box {
+    background: rgba(191, 139, 46, 0.07);
+    border: 1px solid var(--gold-border);
+    border-radius: 12px;
+    padding: 32px;
+    text-align: left;
+  }
+
+  /* FOOTER */
+  footer {
+    background: #050505;
+    border-top: 1px solid rgba(191, 139, 46, 0.1);
+    padding: 32px 40px;
+    text-align: center;
+  }
+
+  .footer-logo {
+    font-family: 'Wix Madefor Display', sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+
+  .footer-logo span {
+    font-weight: 400;
+    color: rgba(191, 139, 46, 0.6);
+  }
+
+  footer p {
+    font-size: 12px;
+    color: rgba(246, 244, 241, 0.2);
+    margin-bottom: 0;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 640px) {
+    nav { padding: 0 20px; }
+    .hero-inner { padding: 60px 20px; }
+    .section { padding: 60px 20px; }
+    .problems-section { padding: 60px 20px; }
+    .guide-section { padding: 60px 20px; }
+    .authority-section { padding: 60px 20px; }
+    .final-cta { padding: 60px 20px; }
+    footer { padding: 28px 20px; }
+    .credibility { padding: 24px 20px; }
+    .cred-inner { gap: 20px; }
+    .authority-card {
+      flex-direction: column;
+      gap: 24px;
+      padding: 32px 24px;
+    }
+    .form-box { padding: 24px 20px; }
+    .final-form-box { padding: 24px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <span class="nav-logo-bold">TEDDY BARRENA</span>
+    <span class="nav-logo-light">Academy</span>
+  </a>
+  <a href="#descarga" class="nav-cta">Descargar Guia</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <span class="hero-badge">Guia Gratuita para Empresarios</span>
+    <h1>Los <span>5 errores de liderazgo</span> que estan frenando a tu empresa</h1>
+    <p class="hero-sub">Y como corregirlos antes de que te cuesten otro ano de crecimiento frenado.</p>
+
+    <div class="hero-pains">
+      <div class="hero-pain">Tu empresa funciona, pero sigue dependiendo de vos para todo.</div>
+      <div class="hero-pain">Delegas, pero las cosas no salen como queres o tenes que rehacerlas.</div>
+      <div class="hero-pain">Tu equipo hace lo que le decis, pero no toma iniciativa ni piensa por su cuenta.</div>
+      <div class="hero-pain">Sentis que trabajas mucho pero el negocio no crece al ritmo que deberia.</div>
+    </div>
+
+    <div class="form-box" id="descarga">
+      <span class="form-label">Descarga la guia gratis</span>
+      <div id="form-area">
+        <div class="form-row">
+          <input class="form-input" type="text" placeholder="Tu nombre" id="name-input" required>
+          <input class="form-input" type="email" placeholder="Tu email" id="email-input" required>
+        </div>
+        <button class="btn-primary" onclick="handleSubmit(event, 'success-hero')">Quiero los 5 errores ahora</button>
+        <p class="form-privacy">Sin spam. Podes darte de baja cuando quieras.</p>
+      </div>
+      <div class="form-success" id="success-hero">
+        <h3>Listo, te lo mandamos ya.</h3>
+        <p>Revisa tu bandeja de entrada en los proximos minutos. Si no llega, chequeá la carpeta de spam.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDIBILITY -->
+<div class="credibility">
+  <div class="cred-inner">
+    <div class="cred-item"><div class="cred-dot"></div>3.200+ seguidores LinkedIn</div>
+    <div class="cred-item"><div class="cred-dot"></div>Newsletter "Lideres Malcriados"</div>
+    <div class="cred-item"><div class="cred-dot"></div>Profesor en UIEAN</div>
+    <div class="cred-item"><div class="cred-dot"></div>Speaker Rotary International</div>
+    <div class="cred-item"><div class="cred-dot"></div>Fundador PROPYO Consultora</div>
+  </div>
+</div>
+
+<!-- PROBLEMS -->
+<section class="problems-section">
+  <div class="section-inner">
+    <p class="section-label">El problema real</p>
+    <h2>El problema no es la estrategia.<br>Es como lideraas.</h2>
+    <p>Hoy los negocios no fallan por falta de informacion ni de estrategias. Fallan porque el dueno no tiene el sistema de liderazgo que le permite salir del modo operador y construir un equipo que funcione sin el.</p>
+    <p>Si tu empresa depende de vos para cada decision, cada problema y cada cliente, no tenes un negocio. Tenes un trabajo donde vos sos el unico empleado que no puede tomarse vacaciones.</p>
+
+    <div class="problem-cards">
+      <div class="problem-card">
+        <h3>El error de la delegacion incompleta</h3>
+        <p>Delegas tareas pero no autoridad ni criterio. Tu equipo sigue esperando tu validacion para cada decision porque nunca les diste un marco claro para tomar las propias.</p>
+      </div>
+      <div class="problem-card">
+        <h3>El error del liderazgo por resultados solamente</h3>
+        <p>Gestionas numeros y tareas, pero no gestionas comportamientos ni cultura. Tu equipo hace lo que piden los KPIs, no lo que la empresa necesita de verdad.</p>
+      </div>
+      <div class="problem-card">
+        <h3>El error de la claridad solo en tu cabeza</h3>
+        <p>Vos sabes perfectamente hacia donde va el negocio. Pero tu equipo no. Trabajan con distintas versiones de la empresa porque nadie les transmitio el proposito ni los valores de manera operativa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDE CONTENTS -->
+<section class="guide-section">
+  <div class="section-inner">
+    <p class="section-label">Que hay dentro de la guia</p>
+    <h2>5 errores. 5 correctivos concretos.</h2>
+    <p style="color: #555; font-size: 16px; margin-bottom: 8px;">No es teoria. Es lo que Teddy ha visto repetirse en empresas argentinas una y otra vez, y los ajustes exactos que cambian el resultado.</p>
+
+    <div class="guide-items">
+      <div class="guide-item">
+        <div class="guide-num">01</div>
+        <div class="guide-item-text">
+          <h3>Lideraz sin criterio compartido</h3>
+          <p>Por que tu equipo no toma decisiones solo y como cambiar eso sin perder el control.</p>
+        </div>
+      </div>
+      <div class="guide-item">
+        <div class="guide-num">02</div>
+        <div class="guide-item-text">
+          <h3>Delegar sin sistema</h3>
+          <p>La diferencia entre delegar una tarea y delegar responsabilidad real. Cuatro pasos para que la delegacion funcione.</p>
+        </div>
+      </div>
+      <div class="guide-item">
+        <div class="guide-num">03</div>
+        <div class="guide-item-text">
+          <h3>Valores como decoracion</h3>
+          <p>Como convertir los valores de tu empresa de un poster en la pared a un filtro de decision diario para tu equipo.</p>
+        </div>
+      </div>
+      <div class="guide-item">
+        <div class="guide-num">04</div>
+        <div class="guide-item-text">
+          <h3>Propósito solo en la presentacion</h3>
+          <p>Por que el proposito que no baja a la operacion destruye mas motivacion de la que genera, y como hacerlo operar.</p>
+        </div>
+      </div>
+      <div class="guide-item">
+        <div class="guide-num">05</div>
+        <div class="guide-item-text">
+          <h3>Ser el cuello de botella</h3>
+          <p>Como identificar si tu empresa depende de vos en exceso y el primer movimiento concreto para empezar a salir de ese rol.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTHORITY -->
+<section class="authority-section">
+  <div class="section-inner">
+    <div class="authority-card">
+      <div class="authority-avatar-placeholder">TB</div>
+      <div class="authority-content">
+        <h3>Teddy Barrena</h3>
+        <p class="authority-title">Mentor en Liderazgo para Duenos de Negocio</p>
+        <p>Coach, consultor y capacitador especializado en liderazgo empresarial. Fundador de Teddy Barrena Academy y de PROPYO Consultora. Director de ArcaCrea S.A. Profesor en la Escuela Argentina de Negocios (UIEAN). Speaker en programas de formacion de lideres de Rotary International.</p>
+        <p style="margin-top: 12px;">Trabaja con empresarios y emprendedores que ya tienen el negocio armado pero sienten que el modelo de liderazgo que los trajo hasta aca no es el que los llevara al proximo nivel.</p>
+        <div class="authority-stats">
+          <div class="authority-stat">
+            <span class="num">3.200+</span>
+            <span class="lbl">Seguidores LinkedIn</span>
+          </div>
+          <div class="authority-stat">
+            <span class="num">2</span>
+            <span class="lbl">Empresas fundadas</span>
+          </div>
+          <div class="authority-stat">
+            <span class="num">$3.000</span>
+            <span class="lbl">USD por mentoria</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="final-cta-inner">
+    <h2>Descargala ahora. Es gratis.</h2>
+    <p>En menos de 30 minutos vas a tener claro exactamente que esta frenando tu empresa y el primer paso para corregirlo.</p>
+    <div class="final-form-box">
+      <span class="form-label">Recibila en tu email</span>
+      <div id="form-area-2">
+        <div class="form-row">
+          <input class="form-input" type="text" placeholder="Tu nombre" id="name-input-2">
+          <input class="form-input" type="email" placeholder="Tu email" id="email-input-2">
+        </div>
+        <button class="btn-primary" onclick="handleSubmit(event, 'success-footer')">Quiero los 5 errores ahora</button>
+        <p class="form-privacy">Sin spam. Podes darte de baja cuando quieras.</p>
+      </div>
+      <div class="form-success" id="success-footer">
+        <h3>Listo, te lo mandamos ya.</h3>
+        <p>Revisa tu bandeja de entrada en los proximos minutos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">TEDDY BARRENA <span>Academy</span></div>
+  <p>Academia de Mentorias para Empresarios y Emprendedores</p>
+  <p style="margin-top: 8px;">teddybarrena.ar</p>
+</footer>
+
+<script>
+function handleSubmit(event, successId) {
+  event.preventDefault();
+  const btn = event.target;
+  const formArea = btn.closest('.form-box, .final-form-box').querySelector('[id^="form-area"]');
+  const success = document.getElementById(successId);
+  if (formArea) formArea.style.display = 'none';
+  if (success) success.style.display = 'block';
+}
+</script>
+
+</body>
+</html>
